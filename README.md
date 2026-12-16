@@ -129,6 +129,10 @@ My portfolio brings together selected websites and projects developed for differ
 </div>
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#2](https://github.com/agenda-paroquial/agenda-paroquial/pull/2) in [agenda-paroquial/agenda-paroquial](https://github.com/agenda-paroquial/agenda-paroquial)
+2. 💪 Opened PR [#2](https://github.com/agenda-paroquial/agenda-paroquial/pull/2) in [agenda-paroquial/agenda-paroquial](https://github.com/agenda-paroquial/agenda-paroquial)
+3. 🎉 Merged PR [#1](https://github.com/agenda-paroquial/agenda-paroquial/pull/1) in [agenda-paroquial/agenda-paroquial](https://github.com/agenda-paroquial/agenda-paroquial)
+4. 💪 Opened PR [#1](https://github.com/agenda-paroquial/agenda-paroquial/pull/1) in [agenda-paroquial/agenda-paroquial](https://github.com/agenda-paroquial/agenda-paroquial)
 <!--END_SECTION:activity-->
 
 ---
